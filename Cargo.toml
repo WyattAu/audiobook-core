@@ -11,10 +11,11 @@ categories = ["multimedia::audio", "data-structures"]
 exclude = [".github/"]
 
 [dependencies]
-# Estate L0 leaves. All three are no_std + alloc with a single thiserror
-# dependency, so this crate stays no_std too.
+# Estate L0 leaves: no_std + alloc (id3-core/mp4-core carry only
+# thiserror; text-kit has zero deps), so this crate stays no_std too.
 id3-core = { version = "0.3", path = "../id3-core" }
 mp4-core = { version = "0.3", path = "../mp4-core" }
+text-kit = { version = "0.1", path = "../text-kit/crates/text-kit" }
 
 [dev-dependencies]
 proptest = "1"

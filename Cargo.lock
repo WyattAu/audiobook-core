@@ -9,6 +9,7 @@ dependencies = [
  "id3-core",
  "mp4-core",
  "proptest",
+ "text-kit",
 ]
 
 [[package]]
@@ -297,6 +298,10 @@ dependencies = [
  "rustix",
  "windows-sys",
 ]
+
+[[package]]
+name = "text-kit"
+version = "0.1.0"
 
 [[package]]
 name = "thiserror"

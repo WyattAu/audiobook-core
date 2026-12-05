@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. Format: [Keep a
 Changelog](https://keepachangelog.com/): versions follow [semver](https://semver.org).
 
+### Changed
+
+- The (hours, minutes, seconds) split is now one shared helper
+  (`time::split_hms`) instead of two hand-rolled copies in
+  `sidecar::format_timecode` and `probe::duration_display`. No output
+  change: both render exactly as before.
+
 ### Fixed
 
 - **An MP3's duration ignored the encoder's own delay and padding.** Every MP3 starts

@@ -98,6 +98,7 @@ pub mod mpeg;
 pub mod probe;
 pub mod sidecar;
 pub mod source;
+mod time;
 pub mod title;
 
 pub use chapter::{Chapter, ChapterSource, Part};

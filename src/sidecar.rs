@@ -363,8 +363,7 @@ pub fn ffmetadata_unescape(value: &str) -> String {
 /// Format milliseconds as `h:mm:ss.mmm`.
 #[must_use]
 pub fn format_timecode(ms: u64) -> String {
-    let (total_s, milli) = (ms / 1000, ms % 1000);
-    let (h, m, s) = (total_s / 3600, (total_s % 3600) / 60, total_s % 60);
+    let (h, m, s, milli) = crate::time::split_hms(ms);
     format!("{h}:{m:02}:{s:02}.{milli:03}")
 }
 

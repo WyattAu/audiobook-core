@@ -544,10 +544,10 @@ impl MediaProbe {
     /// and a title's own running time in the UI should match the player's.
     #[must_use]
     pub fn duration_display(&self) -> String {
-        let Some(total_s) = self.duration_ms.map(|ms| ms / 1000) else {
+        let Some(total_ms) = self.duration_ms else {
             return String::from("--:--");
         };
-        let (h, m, s) = (total_s / 3600, (total_s % 3600) / 60, total_s % 60);
+        let (h, m, s, _) = crate::time::split_hms(total_ms);
         if h > 0 {
             let mut out = String::new();
             out.push_str(&alloc::format!("{h}:"));

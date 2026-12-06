@@ -1,0 +1,14 @@
+# audiobook-core
+
+> Audiobook domain model for Rust: format-independent titles, parts and chapters from MP3 and M4B. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [audiobook-core](https://docs.rs/audiobook-core): v0.5.1, Audiobook domain model for Rust: format-independent titles, parts and chapters from MP3 and M4B
+
+## Docs
+
+- [audiobook-core site](https://audiobook-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/audiobook-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)

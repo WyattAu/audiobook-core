@@ -32,7 +32,7 @@ jobs:
     needs: siblings
     uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@main
     with:
-      estate-siblings: "mp4-core id3-core"
+      estate-siblings: "mp4-core id3-core text-kit"
       tier: a
       all-features: true
       embedded: true

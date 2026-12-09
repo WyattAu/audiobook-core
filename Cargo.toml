@@ -15,7 +15,7 @@ exclude = [".github/"]
 # thiserror; text-kit has zero deps), so this crate stays no_std too.
 id3-core = { version = "0.3", path = "../id3-core" }
 mp4-core = { version = "0.3", path = "../mp4-core" }
-text-kit = { version = "0.1", path = "../text-kit/crates/text-kit" }
+text-kit = { version = "0.2", path = "../text-kit/crates/text-kit" }
 
 [dev-dependencies]
 proptest = "1"

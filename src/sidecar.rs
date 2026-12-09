@@ -1036,15 +1036,11 @@ fn timebase_to_ms(value: i64, num: i64, den: i64) -> Option<u64> {
 
 /// Truncate for a message, on a character boundary.
 fn truncate(s: &str, max: usize) -> String {
-    // text-kit delegate. The budget is char-counted now (the old
-    // boundary-walk counted bytes): content is at most `max` chars, the
-    // ellipsis rides on top, appended only when content was dropped.
-    // ASCII output is byte-identical to the old version; multibyte
-    // content keeps whole characters instead of dropping the tail bytes
-    // that missed the byte budget.
-    let cut = text_kit::truncate_chars(s, max);
-    let mut out = cut.to_string();
-    if cut.len() < s.len() {
+    // text-kit delegate, byte-budgeted like the original boundary walk:
+    // content is at most `max` bytes (whole chars only), the ellipsis
+    // rides on top, appended only when content was dropped.
+    let mut out = text_kit::truncate_bytes(s, max, "");
+    if out.len() < s.len() {
         out.push('…');
     }
     out
@@ -1790,7 +1786,7 @@ title=Literal backslash n n here\n";
         assert_eq!(truncate("abc", 10), "abc");
         let t = truncate("é".repeat(50).as_str(), 5);
         assert!(t.ends_with('…'));
-        assert!(t.chars().count() <= 5 + 1);
+        assert!(t.len() <= 5 + '…'.len_utf8());
     }
 
     #[test]

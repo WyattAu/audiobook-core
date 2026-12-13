@@ -17,6 +17,9 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
   siblings:
     runs-on: ubuntu-latest
@@ -30,7 +33,7 @@ jobs:
 
   quality:
     needs: siblings
-    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@main
+    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@kit-v1
     with:
       estate-siblings: "mp4-core id3-core text-kit"
       tier: a

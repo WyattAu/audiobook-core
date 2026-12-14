@@ -23,6 +23,7 @@ permissions:
 jobs:
   siblings:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       ok: ${{ steps.done.outputs.ok }}
     steps:

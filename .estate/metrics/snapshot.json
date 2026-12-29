@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T21:05:49Z",
-    "commit": "43b7a37",
+    "collected_at": "2026-12-29T05:02:53Z",
+    "commit": "7c8762b",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "audiobook-core",
-          "downloads": 602,
-          "downloads_recent": 602,
+          "downloads": 613,
+          "downloads_recent": 613,
           "source": "https://crates.io/crates/audiobook-core",
           "status": "ok",
           "version_local": "0.5.1",
@@ -27,26 +27,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T21:05:45Z",
+        "updated_at": "2026-12-29T05:02:48Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-25T07:37:03Z",
+            "at": "2026-12-28T15:07:51Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.452,
+          "pass_rate": 0.447,
           "repo": "WyattAu/audiobook-core",
-          "runs_completed": 42,
-          "runs_success": 19,
+          "runs_completed": 47,
+          "runs_success": 21,
           "source": "https://github.com/WyattAu/audiobook-core/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T21:05:46Z",
+        "updated_at": "2026-12-29T05:02:49Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T21:05:47Z",
+        "updated_at": "2026-12-29T05:02:50Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "audiobook-core",
               "direct_deps": 3,
-              "downloads": 602,
+              "downloads": 613,
               "github": "WyattAu/audiobook-core",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 38,
+          "commits_90d": 40,
           "contributors": 4,
-          "last_commit_age_days": 2,
+          "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       },
       "graph": {
@@ -144,7 +144,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       },
       "platform": {
@@ -163,7 +163,35 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T21:05:47Z",
+        "updated_at": "2026-12-29T05:02:50Z",
+        "ver": 1
+      },
+      "progress": {
+        "data": {
+          "files": 13,
+          "fixme": 0,
+          "hack": 0,
+          "lines": 8110,
+          "open_issues": 0,
+          "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+          "status": "ok",
+          "todo": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.progress",
+        "updated_at": "2026-12-29T05:02:52Z",
+        "ver": 1
+      },
+      "secrets": {
+        "data": {
+          "findings": 0,
+          "source": "gitleaks detect over working tree",
+          "status": "ok",
+          "tool": "gitleaks"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.secrets",
+        "updated_at": "2026-12-29T05:02:52Z",
         "ver": 1
       },
       "security": {
@@ -175,7 +203,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T21:05:47Z",
+        "updated_at": "2026-12-29T05:02:50Z",
         "ver": 1
       },
       "size": {
@@ -185,11 +213,82 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T21:05:48Z",
+        "updated_at": "2026-12-29T05:02:51Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "cargo.downloads": [
+        {
+          "ts": "2026-12-26T20:12:53Z",
+          "value": 602.0
+        },
+        {
+          "ts": "2026-12-27T05:03:45Z",
+          "value": 603.0
+        },
+        {
+          "ts": "2026-12-28T05:03:04Z",
+          "value": 605.0
+        }
+      ],
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T20:12:53Z",
+          "value": 0.452
+        },
+        {
+          "ts": "2026-12-27T05:03:45Z",
+          "value": 0.455
+        },
+        {
+          "ts": "2026-12-28T05:03:04Z",
+          "value": 0.457
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T20:12:53Z",
+          "value": 42.0
+        },
+        {
+          "ts": "2026-12-27T05:03:45Z",
+          "value": 44.0
+        },
+        {
+          "ts": "2026-12-28T05:03:04Z",
+          "value": 46.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T20:12:53Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T05:03:45Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:03:04Z",
+          "value": 0.0
+        }
+      ],
+      "workspace.crate_count": [
+        {
+          "ts": "2026-12-26T20:12:53Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:03:45Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-28T05:03:04Z",
+          "value": 1.0
+        }
+      ]
+    },
     "metrics": [
       {
         "label": "measured",
@@ -203,7 +302,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/audiobook-core",
         "unit": "count",
-        "value": 602
+        "value": 613
       },
       {
         "label": "measured",
@@ -217,19 +316,103 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/audiobook-core/actions",
         "unit": "ratio",
-        "value": 0.452
+        "value": 0.447
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/audiobook-core/actions",
         "unit": "count",
-        "value": 42
+        "value": 47
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
         "source": "cargo audit",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "code.lines",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 8110
+      },
+      {
+        "label": "measured",
+        "name": "code.files",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 13
+      },
+      {
+        "label": "measured",
+        "name": "code.unsafe_blocks",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "code.unwraps",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 98
+      },
+      {
+        "label": "measured",
+        "name": "code.msrv",
+        "source": "Cargo.toml",
+        "unit": "text",
+        "value": "1.85"
+      },
+      {
+        "label": "measured",
+        "name": "graph.lock_packages",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 46
+      },
+      {
+        "label": "measured",
+        "name": "graph.deps_direct",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 4
+      },
+      {
+        "label": "measured",
+        "name": "graph.duplicate_crates",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 3
+      },
+      {
+        "label": "measured",
+        "name": "progress.todo",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.fixme",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.open_issues",
+        "source": "GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.secrets_found",
+        "source": "gitleaks detect",
         "unit": "count",
         "value": 0
       }
@@ -239,6 +422,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T21:05:49Z",
+  "updated_at": "2026-12-29T05:02:53Z",
   "ver": 1
 }

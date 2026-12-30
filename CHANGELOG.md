@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. Format: [Keep a
 Changelog](https://keepachangelog.com/): versions follow [semver](https://semver.org).
 
+## [0.5.2] - 2026-12-30
+
+### Changed
+
+- Unit-scale constants now come from `units-kit` 0.2 (`bytes::MIB`,
+  `time::SECS_PER_DAY`) instead of re-derived literals. Every value is
+  identical by definition; no behavior change.
+
 ### Changed
 
 - The (hours, minutes, seconds) split is now one shared helper

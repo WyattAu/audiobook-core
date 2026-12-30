@@ -21,6 +21,7 @@ pub(crate) fn split_hms(ms: u64) -> (u64, u64, u64, u64) {
 #[cfg(test)]
 mod tests {
     use super::split_hms;
+    use units::time;
 
     #[test]
     fn splits_round_values() {
@@ -44,7 +45,16 @@ mod tests {
             );
             assert_eq!(split_hms(ms), expected);
         };
-        for ms in [0, 1, 999, 1_000, 59_999, 3_599_999, 86_400_000, u64::MAX] {
+        for ms in [
+            0,
+            1,
+            999,
+            1_000,
+            59_999,
+            3_599_999,
+            time::SECS_PER_DAY * time::MILLIS_PER_SECOND,
+            u64::MAX,
+        ] {
             check(ms);
         }
     }

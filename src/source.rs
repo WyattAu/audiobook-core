@@ -24,6 +24,7 @@
 //! slow one, so the windows are sized from the container rather than from a guess.
 
 use alloc::vec::Vec;
+use units::bytes;
 
 /// Bytes read from the start of a file to identify it and find its first frame.
 pub const HEAD_WINDOW: usize = 16 * 1024;
@@ -50,7 +51,7 @@ pub const TAIL_WINDOW: usize = 8 * 1024;
 /// field cannot make a library scan allocate whatever it asks for. A tag beyond it is
 /// read up to the cap and parsed from that, which for an over-sized tag means the frames
 /// after the cap are simply absent — reported as absent, not guessed at.
-pub const MAX_TAG_BYTES: u64 = 32 * 1024 * 1024;
+pub const MAX_TAG_BYTES: u64 = 32 * bytes::MIB;
 
 /// Read up to `len` bytes from `offset`, returning however many were available.
 #[must_use]
@@ -320,7 +321,8 @@ mod tests {
     fn an_ape_size_bigger_than_the_window_is_not_claimed() {
         // A footer claiming 100 MB from a window that holds 8 KB is not a footer at the
         // end of this file's tags, and reporting it would be a number nobody can check.
-        let size = 100u32 * 1024 * 1024;
+        // APE's size field is u32; the bytes family is u64, so downcast the exact value.
+        let size = (100 * bytes::MIB) as u32;
         let mut file = vec![0u8; 4096];
         let at = file.len() - 32;
         let marker = file.len() - 8;

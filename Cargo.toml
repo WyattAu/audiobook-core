@@ -1,6 +1,6 @@
 [package]
 name = "audiobook-core"
-version = "0.5.1"
+version = "0.5.2"
 edition = "2021"
 rust-version = "1.85"
 description = "Audiobook domain model for Rust: format-independent titles, parts and chapters from MP3 and M4B"
@@ -16,6 +16,7 @@ exclude = [".github/"]
 id3-core = { version = "0.3", path = "../id3-core" }
 mp4-core = { version = "0.3", path = "../mp4-core" }
 text-kit = { version = "0.2", path = "../text-kit/crates/text-kit" }
+units-kit = "0.2"
 
 [dev-dependencies]
 proptest = "1"

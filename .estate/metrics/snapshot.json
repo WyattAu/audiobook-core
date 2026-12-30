@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-29T05:02:53Z",
-    "commit": "7c8762b",
+    "collected_at": "2026-12-30T05:06:06Z",
+    "commit": "c738506",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "audiobook-core",
-          "downloads": 613,
-          "downloads_recent": 613,
+          "downloads": 642,
+          "downloads_recent": 642,
           "source": "https://crates.io/crates/audiobook-core",
           "status": "ok",
           "version_local": "0.5.1",
@@ -27,7 +27,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-29T05:02:48Z",
+        "updated_at": "2026-12-30T05:06:00Z",
         "ver": 1
       },
       "ci": {
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-29T05:02:49Z",
+        "updated_at": "2026-12-30T05:06:02Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-29T05:02:50Z",
+        "updated_at": "2026-12-30T05:06:04Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "audiobook-core",
               "direct_deps": 3,
-              "downloads": 613,
+              "downloads": 642,
               "github": "WyattAu/audiobook-core",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:04Z",
         "ver": 1
       },
       "docs": {
@@ -103,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:04Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 40,
+          "commits_90d": 41,
           "contributors": 4,
           "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
@@ -117,7 +117,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       },
       "graph": {
@@ -144,7 +144,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       },
       "platform": {
@@ -163,7 +163,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-29T05:02:50Z",
+        "updated_at": "2026-12-30T05:06:04Z",
         "ver": 1
       },
       "progress": {
@@ -179,7 +179,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-29T05:02:52Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       },
       "secrets": {
@@ -191,7 +191,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-29T05:02:52Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       },
       "security": {
@@ -199,11 +199,13 @@
           "advisories": [],
           "advisories_open": 0,
           "source": "cargo audit (audiobook-core)",
-          "status": "ok"
+          "status": "ok",
+          "vulns": 0,
+          "warnings": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-29T05:02:50Z",
+        "updated_at": "2026-12-30T05:06:04Z",
         "ver": 1
       },
       "size": {
@@ -213,7 +215,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-29T05:02:51Z",
+        "updated_at": "2026-12-30T05:06:05Z",
         "ver": 1
       }
     },
@@ -302,7 +304,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/audiobook-core",
         "unit": "count",
-        "value": 613
+        "value": 642
       },
       {
         "label": "measured",
@@ -328,7 +330,21 @@
       {
         "label": "measured",
         "name": "security.advisories.open",
-        "source": "cargo audit",
+        "source": "cargo audit (audiobook-core)",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.vulns",
+        "source": "cargo audit (audiobook-core)",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.warnings",
+        "source": "cargo audit (audiobook-core)",
         "unit": "count",
         "value": 0
       },
@@ -422,6 +438,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-29T05:02:53Z",
+  "updated_at": "2026-12-30T05:06:06Z",
   "ver": 1
 }

@@ -12,21 +12,21 @@ assembled from MP3 (`id3-core`) and MP4/M4B (`mp4-core`).
 <td valign="top">
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
-<tr><td>cargo.version.published</td><td>0.5.1</td><td></td></tr>
-<tr><td>downloads</td><td>642</td><td><sub>↑</sub></td></tr>
+<tr><td>cargo.version.published</td><td>0.5.2</td><td></td></tr>
+<tr><td>downloads</td><td>650</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>44.7 %</td><td><sub>↑</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>47</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>42.9 %</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>49</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>0</td><td></td></tr>
-<tr><td>code.lines</td><td>8,110</td><td></td></tr>
+<tr><td>code.lines</td><td>8,122</td><td></td></tr>
 <tr><td>code.files</td><td>13</td><td></td></tr>
 <tr><td>code.unsafe_blocks</td><td>1</td><td></td></tr>
 <tr><td>code.unwraps</td><td>98</td><td></td></tr>
 <tr><td>code.msrv</td><td>1.85</td><td></td></tr>
-<tr><td>graph.lock_packages</td><td>46</td><td></td></tr>
-<tr><td>graph.deps_direct</td><td>4</td><td></td></tr>
+<tr><td>graph.lock_packages</td><td>47</td><td></td></tr>
+<tr><td>graph.deps_direct</td><td>5</td><td></td></tr>
 <tr><td>graph.duplicate_crates</td><td>3</td><td></td></tr>
 <tr><td>progress.todo</td><td>0</td><td></td></tr>
 <tr><td>progress.fixme</td><td>0</td><td></td></tr>
@@ -50,7 +50,7 @@ assembled from MP3 (`id3-core`) and MP4/M4B (`mp4-core`).
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| audiobook-core | 0.5.1 | 642 | 0 | 0 | n/a | 3 | false | false |
+| audiobook-core | 0.5.2 | 650 | 0 | 0 | n/a | 4 | false | false |
 </details>
 
 ```mermaid
@@ -75,7 +75,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| audiobook-core | 0.5.1 | 642 | 0 | 0 | n/a | 3 | false | false |
+| audiobook-core | 0.5.2 | 650 | 0 | 0 | n/a | 4 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 

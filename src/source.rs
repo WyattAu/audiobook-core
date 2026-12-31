@@ -27,14 +27,14 @@ use alloc::vec::Vec;
 use units::bytes;
 
 /// Bytes read from the start of a file to identify it and find its first frame.
-pub const HEAD_WINDOW: usize = 16 * 1024;
+pub const HEAD_WINDOW: usize = 16 * units::bytes::KIB as usize;
 
 /// Bytes read from the start of an MP3's audio, once the tag has been passed, to find the
 /// first frame and the Xing, Info and LAME headers inside it.
 ///
 /// A tag frame is at most 417 bytes at the common audiobook rates, and everything the
 /// duration needs sits inside it, so 4 KiB is generous.
-pub const AUDIO_WINDOW: usize = 4 * 1024;
+pub const AUDIO_WINDOW: usize = 4 * units::bytes::KIB as usize;
 
 /// Bytes read from the end of a file.
 ///
@@ -42,7 +42,7 @@ pub const AUDIO_WINDOW: usize = 4 * 1024;
 /// there. Nothing else needs the tail: an encoder that wrote a frame count puts it at the
 /// front, and one that did not is estimated from the bitrate, where the tail's only job
 /// is to say how much of the file is *not* audio.
-pub const TAIL_WINDOW: usize = 8 * 1024;
+pub const TAIL_WINDOW: usize = 8 * units::bytes::KIB as usize;
 
 /// The largest ID3v2 tag this module reads into memory in one piece.
 ///
